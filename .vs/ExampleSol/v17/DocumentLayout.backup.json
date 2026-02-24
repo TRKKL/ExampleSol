@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\models\\createorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\models\\createorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iordereditemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iordereditemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\models\\userpaymentsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\models\\userpaymentsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iuserpaymentsummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iuserpaymentsummaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.client\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|solutionrelative:example.client\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iservicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iservicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\services\\servicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\services\\servicebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.client\\clientbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|solutionrelative:example.client\\clientbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.client\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B30EC70-A1CB-4409-93AC-67D8CE76F3A1}|Example.Client\\Example.Client.csproj|solutionrelative:example.client\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.shared\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93AAA46A-EA78-4E27-B4B2-ABDD4A242903}|Example.Shared\\Example.Shared.csproj|solutionrelative:example.shared\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\ordereditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\ordereditemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\userpaymentsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\userpaymentsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.api\\controllers\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D8B360-6E21-4F25-8A5F-FA9C43BA8B07}|Example.API\\Example.API.csproj|solutionrelative:example.api\\controllers\\createordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|c:\\users\\hacit\\source\\repos\\examplesol\\example.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F9DD826C-83BD-4CE3-8A78-2B09ED2A745B}|Example.Web\\Example.Web.csproj|solutionrelative:example.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IOrderService.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:57.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IOrderedItemService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IOrderedItemService.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IOrderedItemService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IOrderedItemService.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IOrderedItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:07.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateOrder.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Models\\CreateOrder.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Models\\CreateOrder.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Models\\CreateOrder.cs",
+              "RelativeToolTip": "Example.Shared\\Models\\CreateOrder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:03:23.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Example.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Example.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:54:47.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Example.Web\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T08:35:15.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Example.Web\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T08:35:26.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Program.cs",
+              "RelativeDocumentMoniker": "Example.API\\Program.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Program.cs",
+              "RelativeToolTip": "Example.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:59:33.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Pages\\Counter.razor",
+              "RelativeToolTip": "Example.Web\\Components\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T05:15:02.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserPaymentSummary.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Models\\UserPaymentSummary.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Models\\UserPaymentSummary.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Models\\UserPaymentSummary.cs",
+              "RelativeToolTip": "Example.Shared\\Models\\UserPaymentSummary.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:48:57.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserPaymentSummaryService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IUserPaymentSummaryService.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IUserPaymentSummaryService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IUserPaymentSummaryService.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IUserPaymentSummaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:21:37.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IUserService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IUserService.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:06.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\UserService.cs",
+              "RelativeDocumentMoniker": "Example.Client\\UserService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\UserService.cs",
+              "RelativeToolTip": "Example.Client\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:33:53.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IServiceBase.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IServiceBase.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IServiceBase.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IServiceBase.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IServiceBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:03.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServiceBase.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Services\\ServiceBase.cs",
+              "RelativeDocumentMoniker": "Example.API\\Services\\ServiceBase.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Services\\ServiceBase.cs",
+              "RelativeToolTip": "Example.API\\Services\\ServiceBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:22:18.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClientBase.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\ClientBase.cs",
+              "RelativeDocumentMoniker": "Example.Client\\ClientBase.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\ClientBase.cs",
+              "RelativeToolTip": "Example.Client\\ClientBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:27:03.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\ProductService.cs",
+              "RelativeDocumentMoniker": "Example.Client\\ProductService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Client\\ProductService.cs",
+              "RelativeToolTip": "Example.Client\\ProductService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:15:07.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Example.Shared\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Shared\\Services\\IProductService.cs",
+              "RelativeToolTip": "Example.Shared\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:04.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:50.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:19:49.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Example.API\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Services\\ProductService.cs",
+              "RelativeToolTip": "Example.API\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:45:07.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:36:40.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderedItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\OrderedItemsController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\OrderedItemsController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\OrderedItemsController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\OrderedItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:16:12.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserPaymentSummaryController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\UserPaymentSummaryController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\UserPaymentSummaryController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\UserPaymentSummaryController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\UserPaymentSummaryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:49:00.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateOrderController.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\CreateOrderController.cs",
+              "RelativeDocumentMoniker": "Example.API\\Controllers\\CreateOrderController.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.API\\Controllers\\CreateOrderController.cs",
+              "RelativeToolTip": "Example.API\\Controllers\\CreateOrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:05:14.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\_Imports.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\_Imports.razor",
+              "RelativeToolTip": "Example.Web\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T08:34:46.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\App.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\App.razor",
+              "RelativeToolTip": "Example.Web\\Components\\App.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-28T08:34:50.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Example.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Program.cs",
+              "RelativeToolTip": "Example.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:31:38.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Example.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\appsettings.json",
+              "RelativeToolTip": "Example.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-28T08:34:35.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "Example.Web\\Components\\Routes.razor",
+              "ToolTip": "C:\\Users\\hacit\\source\\repos\\ExampleSol\\Example.Web\\Components\\Routes.razor",
+              "RelativeToolTip": "Example.Web\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T08:19:43.104Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+﻿@page "/counter"
+@using MudBlazor
+@using Example.Shared.Models
+@using Example.Shared.Services
+@inject IServiceBase<UserPaymentSummary> PaymentSummaryService
+
+<MudTabs Elevation="0" @bind-ActivePanelIndex="activeIndex">
+    <MudTabPanel Text="Create Order">
+        <MudStack Spacing="2" Class="pa-4 max-w-sm">
+            <MudTextField @bind-Value="createModel.Name" Label="Name" />
+            <MudSelect T="string" Label="Product" @bind-Value="createModel.ProductName">
+                @foreach (var food in _foods)
+                {
+                    <MudSelectItem Value="@food">@food</MudSelectItem>
+                }
+            </MudSelect>
+            <MudNumericField @bind-Value="createModel.Quantity" Label="Quantity" Min="1" />
+            <MudButton Color="Color.Primary" OnClick="CreateOrderAsync">Create</MudButton>
+            <MudText Color="@createStatusColor">@createStatus</MudText>
+        </MudStack>
+    </MudTabPanel>
+
+
+    <MudTabPanel Text="Pay Order">
+        <MudTable Items="summaries" Dense="true" Hover="true" Bordered="true">
+            <HeaderContent>
+                <MudTh>UserId</MudTh>
+                <MudTh>Name</MudTh>
+                <MudTh>Total</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd>@context.UserId</MudTd>
+                <MudTd>@context.Name</MudTd>
+                <MudTd>@context.Total</MudTd>
+            </RowTemplate>
+        </MudTable>
+    </MudTabPanel>
+
+    <MudTabPanel Text="Update Order">
+
+    </MudTabPanel>
+</MudTabs>
+
+
+
+@inject IServiceBase<CreateOrder> CreateOrderService
+
+@code {
+    int activeIndex = 1;
+    List<UserPaymentSummary> summaries = new();
+
+    CreateOrder createModel = new() { Quantity = 1 };
+    string? createStatus;
+    Color createStatusColor = Color.Default;
+
+    private readonly string[] _foods =
+    {
+
+		"Pizza","Pasta","Burger"
+            
+    };
+
+    async Task CreateOrderAsync()
+    {
+        try
+        {
+            var res = await CreateOrderService.AddAsync(createModel);
+            createStatus = "Order created.";
+            createStatusColor = Color.Success;
+
+
+            createModel = new() { Quantity = 1 };
+        }
+        catch (Exception ex)
+        {
+            createStatus = ex.Message;
+            createStatusColor = Color.Error;
+        }
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            summaries = await PaymentSummaryService.GetAllAsync();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine(ex);
+            summaries = new(); 
+        }
+    }
+
+}
