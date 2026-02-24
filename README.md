@@ -1,8 +1,8 @@
-# Order List Project
+# Order Management System Project
 
 ## 📌 Overview
 
-Order List is a structured experimental project built with **C# and Blazor** to practice modern .NET application architecture, database management, and full-stack integration.
+Order Management System is a structured experimental project built with **C# and Blazor** to practice modern .NET application architecture, database management, and full-stack integration.
 
 The primary goal of this project is to demonstrate:
 
